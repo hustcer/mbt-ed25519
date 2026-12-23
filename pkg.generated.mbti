@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "hustcer/ed25519"
 
 import {
@@ -36,17 +36,13 @@ pub fn Ed25519Error::to_string(Self) -> String
 pub impl Show for Ed25519Error
 
 // Types and methods
-pub struct SigningKey {
-  // private fields
-}
+type SigningKey
 pub fn SigningKey::from_seed(BytesView) -> Self raise Ed25519Error
 pub fn SigningKey::public_key(Self) -> Bytes
 pub fn SigningKey::sign(Self, BytesView) -> Bytes
 pub fn SigningKey::verifying_key(Self) -> VerifyingKey
 
-pub struct VerifyingKey {
-  // private fields
-}
+type VerifyingKey
 pub fn VerifyingKey::from_public_key(BytesView) -> Self raise Ed25519Error
 pub fn VerifyingKey::public_key(Self) -> Bytes
 pub fn VerifyingKey::verify(Self, BytesView, BytesView) -> Bool

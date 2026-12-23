@@ -43,21 +43,21 @@ priv struct ExtendedPoint {
 
 ///|
 /// Expanded Ed25519 signing key for repeated signing with the same seed.
-pub struct SigningKey {
-  priv a : BigInt
-  priv prefix : Bytes
-  priv public_key : Bytes
+struct SigningKey {
+  a : BigInt
+  prefix : Bytes
+  public_key : Bytes
   // The public point a*B in extended coordinates, retained from key
   // derivation so verifying_key() can build its table without re-decoding
   // and re-validating the encoded public key.
-  priv public_point : ExtendedPoint
+  public_point : ExtendedPoint
 }
 
 ///|
 /// Expanded Ed25519 verifying key for repeated verification.
-pub struct VerifyingKey {
-  priv public_key : Bytes
-  priv neg_public_key_window5_table : Array[ExtendedPoint]
+struct VerifyingKey {
+  public_key : Bytes
+  neg_public_key_window5_table : Array[ExtendedPoint]
 }
 
 ///|
